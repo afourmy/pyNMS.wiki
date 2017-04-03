@@ -1,4 +1,4 @@
-# A simple use case: create an OSPF tessaract (4-hypercube)
+# Creation of an OSPF hybercube
 
 ## Create the tessaract
 
