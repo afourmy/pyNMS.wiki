@@ -42,7 +42,13 @@ The parameters used by the algorithm can be modified by the user in the Drawing 
 
 When the algorithm is being executed, the display is updated in real-time for the user to see how the nodes' position evolve. Parameters can also be modified in real-time: the change will be instantly taken into consideration.
 
-- The 'Display' panel 
+- The 'Display' panel contains three frames:
+ * The top frame controls the multi-layer display: the multi-layer button allows the user to switch between regular and multi-layer display. Next to this button, the 'L1/L2/L3/L4' defines whether a layer should or shouldn't be displayed.
+For instance, if the L2 button is unticked, all layer-4 objects will be removed from the canvas: that includes switches (both Ethernet and WDM switches), optical channel and LACP LAG.
+
+ * The middle frame controls the per-subtype display. If a button is pressed (it is sunken), the corresponding objects are displayed. If it is raised, the objects are not displayed.
+
+ * Finally, the bottom frame controls the per-type and per-subtype labelling: it allows the user to define which property is to be displayed as a label for a given type or subtype of object.
 # Features
 
 ## Graph visualization
