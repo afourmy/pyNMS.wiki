@@ -10,6 +10,6 @@ The following rules are used at import:
   * each row defines an object, each column defines a property
   * any property can be imported, even if it doesn't natively exist in NetDim's model. A property that does not exist is automatically added to the model.
   * native properties do not necessarily need to be imported: if they're not in the file, they will be initialized to a default value.
-  * some properties are mandatory:
+  * some properties are mandatory to create the object:
     * a link is defined with a source node and a destination.
     * an interface is defined with a node and a link.
