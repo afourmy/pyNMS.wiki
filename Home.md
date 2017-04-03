@@ -23,12 +23,12 @@ The 'Creation' panel also includes the 'Graph generation' menu. Four topologies 
 For a tree, the dimension is the number of layers, while for any other topology, the dimension is the total number of nodes.
 
 Some mouse bindings are always available, whether in selection or creation mode:
-..* The mouse scroll is used for zooming and unzooming the view
-..* Upon clicking on the right-click button, a menu is generated (node menu if on a node, general menu otherwise)
-..* The right-click button, if held down, allows the user to move the view in any direction
+  * The mouse scroll is used for zooming and unzooming the view
+  * Upon clicking on the right-click button, a menu is generated (node menu if on a node, general menu otherwise)
+  * The right-click button, if held down, allows the user to move the view in any direction
 
 - The 'Drawing' panel contains:
-* A frame to execute a force-based drawing algorithm. 
+ * A frame to execute a force-based drawing algorithm. 
 A drawing algorithm aims at placing all nodes in a visually optimal fashion, for the user to better comprehend how the network is organized. Drawing algorithms can be applied a either all nodes displayed on the canvas, or a subset of nodes if a selection exists at the time the algorithm starts.
 
 The main idea behind graph drawing algorithm is to assign forces to nodes and links and try to minimize the energy of the resulting system:
