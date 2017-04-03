@@ -18,10 +18,8 @@ The main menu in NetDim is made of five panels: Creation, Routing, Drawing, Disp
 - the 'Creation' panel allows the user to switch between the two main modes: the object creation mode, and the selection mode. 
 Clicking on the blue cross activates the "Selection mode", used for selecting and moving the nodes on the canvas. Whenever an object is selected, it is highlighted in red.
 Clicking on any object in the menu activates the "Creation mode": for a node, a single left-click on the canvas creates a new object; for a link, pressing left-click allows to draw a line from the source node to the destination node of the link.
-
 The 'Creation' panel also includes the 'Graph generation' menu. Four topologies are available: tree, star, full-mesh and ring. Upon clicking on a topology, a window pops up for the user to define the dimension of the topology, and the type of nodes to be created.
 For a tree, the dimension is the number of layers, while for any other topology, the dimension is the total number of nodes.
-
 Some mouse bindings are always available, whether in selection or creation mode:
   * The mouse scroll is used for zooming and unzooming the view
   * Upon clicking on the right-click button, a menu is generated (node menu if on a node, general menu otherwise)
