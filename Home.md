@@ -1,18 +1,35 @@
 # Introduction
 
-Netdim is a network design and planning software.
+Netdim is a network modeling and automation software.
 
-A network in NetDim is made of:
-- devices (router, optical switch, host machine or antenna)
-- physical links (<a href="https://en.wikipedia.org/wiki/Link_aggregation">trunks</a>)
-- routes
-- traffic links
-- [autonomous systems] (https://en.wikipedia.org/wiki/Autonomous_system_%28Internet%29) (AS)
+A network in NetDim is made of network devices (routers, optical switches, antennas, etc) and links.
+There are four layers of links:
+- the physical layer: ethernet and optical (WDM) links
+- the layer 2 (optical channel (OCh), LACP LAG)
+- the layer 3 (pseudowires (L3 VPN), BGP peering)
+- the traffic layer (links carrying a traffic flow in Mbps)
 
-A physical link in NetDim is called a trunk: it represents a set of physical links aggregated together.
-An autonomous system is a set of devices exchanging routing and signalization messages to carry the incoming traffic.
-The path of a traffic flow inside an AS depends on the [protocol] (https://en.wikipedia.org/wiki/Communications_protocol) used
-in the AS.
+Devices can be grouped together in an Autonomous System (AS). An AS is a set of devices exchanging routing and signalization messages to carry the incoming traffic. The path of a traffic flow inside an AS depends on the protocol of the AS. The three main IGP have been implemented so far: RIP, OSPF, and IS-IS.
+
+# Getting started
+
+The main menu in NetDim is made of five panels: Creation, Routing, Drawing, Display and View.
+
+- the 'Creation' panel allows the user to switch between the two main modes: the object creation mode, and the selection mode. 
+Clicking on the blue cross activates the "Selection mode", used for selecting and moving the nodes on the canvas. Whenever an object is selected, it is highlighted in red.
+Clicking on any object in the menu activates the "Creation mode": for a node, a single left-click on the canvas creates a new object; for a link, pressing left-click allows to draw a line from the source node to the destination node of the link.
+
+The 'Creation' panel also includes the 'Graph generation' menu. Four topologies are available: tree, star, full-mesh and ring. Upon clicking on a topology, a window pops up for the user to define the dimension of the topology, and the type of nodes to be created.
+For a tree, the dimension is the number of layers, while for any other topology, the dimension is the total number of nodes.
+
+Some mouse bindings are always available, whether in selection or creation mode:
+- The mouse scroll is used for zooming and unzooming the view
+- Upon clicking on the right-click button, a menu is generated (node menu if on a node, general menu otherwise)
+- The right-click button, if held down, allows the user to move the view in any direction
+
+- The 'Drawing' panel contains:
+* A frame to execute a force-based drawing algorithm. Drawing algorithms can be applied a either all nodes displayed on the canvas, or a subset of nodes if a selection exists at the time the algorithm starts.
+A drawing algorithm aims at placing all nodes in a visually optimal fashion, for the user to better comprehend how the network is organized.
 
 # Features
 
