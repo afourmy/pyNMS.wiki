@@ -6,8 +6,8 @@
 
 [[A simple use case]]
 
-# Specific feature
+# Specific features
 
-[[Import/Export]]
+[[Import Export]]
 
 
