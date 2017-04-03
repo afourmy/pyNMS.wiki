@@ -1,16 +1,3 @@
-# Introduction
-
-Netdim is a network modeling and automation software.
-
-A network in NetDim is made of network devices (routers, optical switches, antennas, etc) and links.
-There are four layers of links:
-- the physical layer: ethernet and optical (WDM) links
-- the layer 2 (optical channel (OCh), LACP LAG)
-- the layer 3 (pseudowires (L3 VPN), BGP peering)
-- the traffic layer (links carrying a traffic flow in Mbps)
-
-Devices can be grouped together in an Autonomous System (AS). An AS is a set of devices exchanging routing and signalization messages to carry the incoming traffic. The path of a traffic flow inside an AS depends on the protocol of the AS. The three main IGP have been implemented so far: RIP, OSPF, and IS-IS.
-
 # Getting started
 
 The main menu in NetDim is made of five sub-menus: Creation, Routing, Drawing, Display and View.
