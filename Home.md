@@ -40,8 +40,9 @@ The parameters used by the algorithm can be modified by the user in the Drawing 
  * Spring stiffness: constant of the Hooke's law (F = kX, where k is the spring stiffness). The higher it is, the more compressed the spring are.
  * Equilibrium length: length of the spring at the equilibrium state, when the spring is neither compressed nor stretched.
 
-Real-time drawing: when the algorithm is being executed, the display is updated in real-time for the user to see the evolution of the drawing process. Parameters can b
+When the algorithm is being executed, the display is updated in real-time for the user to see how the nodes' position evolve. Parameters can also be modified in real-time: the change will be instantly taken into consideration.
 
+- The 'Display' panel 
 # Features
 
 ## Graph visualization
