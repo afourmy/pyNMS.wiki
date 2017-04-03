@@ -16,11 +16,11 @@ Devices can be grouped together in an Autonomous System (AS). An AS is a set of 
 The main menu in NetDim is made of five panels: Creation, Routing, Drawing, Display and View.
 
 - the 'Creation' panel allows the user to switch between the two main modes: the object creation mode, and the selection mode. 
-Clicking on the blue cross activates the "Selection mode", used for selecting and moving the nodes on the canvas. Whenever an object is selected, it is highlighted in red.
-Clicking on any object in the menu activates the "Creation mode": for a node, a single left-click on the canvas creates a new object; for a link, pressing left-click allows to draw a line from the source node to the destination node of the link.
+  Clicking on the blue cross activates the "Selection mode", used for selecting and moving the nodes on the canvas. Whenever an object is selected, it is highlighted in red.
+  Clicking on any object in the menu activates the "Creation mode": for a node, a single left-click on the canvas creates a new object; for a link, pressing left-click allows to draw a line from the source node to the destination node of the link.
 
   The 'Creation' panel also includes the 'Graph generation' menu. Four topologies are available: tree, star, full-mesh and ring. Upon clicking on a topology, a window pops up for the user to define the dimension of the topology, and the type of nodes to be created.
-For a tree, the dimension is the number of layers, while for any other topology, the dimension is the total number of nodes.
+  For a tree, the dimension is the number of layers, while for any other topology, the dimension is the total number of nodes.
 
   Some mouse bindings are always available, whether in selection or creation mode:
   * The mouse scroll is used for zooming and unzooming the view
@@ -28,27 +28,29 @@ For a tree, the dimension is the number of layers, while for any other topology,
   * The right-click button, if held down, allows the user to move the view in any direction
 
 - The 'Drawing' panel contains:
- * A frame to execute a force-based drawing algorithm. 
+
+  * A frame to execute a force-based drawing algorithm. 
 A drawing algorithm aims at placing all nodes in a visually optimal fashion, for the user to better comprehend how the network is organized. Drawing algorithms can be applied a either all nodes displayed on the canvas, or a subset of nodes if a selection exists at the time the algorithm starts.
 
-The main idea behind graph drawing algorithm is to assign forces to nodes and links and try to minimize the energy of the resulting system:
- * nodes are considered electrically charged particles and assigned to Coulomb force to repulse each other
- * links are considered springs, and the two remote ends of the link are attracted, following the Hooke's law principle
+  The main idea behind graph drawing algorithm is to assign forces to nodes and links and try to minimize the energy of the resulting system:
+    * nodes are considered electrically charged particles and assigned to Coulomb force to repulse each other
+    * links are considered springs, and the two remote ends of the link are attracted, following the Hooke's law principle
 
-The parameters used by the algorithm can be modified by the user in the Drawing panel:
- * Coulomb factor: constant of the Coulomb law: it is the strength of the repulsion force.
- * Spring stiffness: constant of the Hooke's law (F = kX, where k is the spring stiffness). The higher it is, the more compressed the spring are.
- * Equilibrium length: length of the spring at the equilibrium state, when the spring is neither compressed nor stretched.
+  The parameters used by the algorithm can be modified by the user in the Drawing panel:
+    * Coulomb factor: constant of the Coulomb law: it is the strength of the repulsion force.
+    * Spring stiffness: constant of the Hooke's law (F = kX, where k is the spring stiffness). The higher it is, the more compressed the spring are.
+    * Equilibrium length: length of the spring at the equilibrium state, when the spring is neither compressed nor stretched.
 
-When the algorithm is being executed, the display is updated in real-time for the user to see how the nodes' position evolve. Parameters can also be modified in real-time: the change will be instantly taken into consideration.
+  When the algorithm is being executed, the display is updated in real-time for the user to see how the nodes' position evolve. Parameters can also be modified in real-time: the change will be instantly taken into consideration.
 
 - The 'Display' panel contains three frames:
- * The top frame controls the multi-layer display: the multi-layer button allows the user to switch between regular and multi-layer display. Next to this button, the 'L1/L2/L3/L4' defines whether a layer should or shouldn't be displayed.
+
+  * The top frame controls the multi-layer display: the multi-layer button allows the user to switch between regular and multi-layer display. Next to this button, the 'L1/L2/L3/L4' defines whether a layer should or shouldn't be displayed.
 For instance, if the L2 button is unticked, all layer-4 objects will be removed from the canvas: that includes switches (both Ethernet and WDM switches), optical channel and LACP LAG.
 
- * The middle frame controls the per-subtype display. If a button is pressed (it is sunken), the corresponding objects are displayed. If it is raised, the objects are not displayed.
+  * The middle frame controls the per-subtype display. If a button is pressed (it is sunken), the corresponding objects are displayed. If it is raised, the objects are not displayed.
 
- * Finally, the bottom frame controls the per-type and per-subtype labelling: it allows the user to define which property is to be displayed as a label for a given type or subtype of object.
+  * Finally, the bottom frame controls the per-type and per-subtype labelling: it allows the user to define which property is to be displayed as a label for a given type or subtype of object.
 # Features
 
 ## Graph visualization
