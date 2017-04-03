@@ -24,14 +24,9 @@ On a 4-layer deep tree which nodes are initially drawn at a random position on t
 
 # Saving and import/export
 
-Projects can be saved to an excel or a csv format. This can also be used to import an existing network into NetDim.
+Projects are saved in an Excel file. An Excel can also be created to import an existing network into NetDim.
 
 ![Excel project](https://github.com/mintoo/networks/raw/master/Readme/xls_import.PNG)
-
-It is also possible to import graphml files from the [Topology Zoo] (http://www.topology-zoo.org/). The Topology Zoo gathers information about existing networks. All files are provided in the Workspace Folder.
-As an example, this is the topology of the RENATER network in France, in 2010:
-
-![Graphml Impport](https://github.com/mintoo/networks/raw/master/Readme/RENATER.PNG)
 
 # AS Management
 
@@ -62,9 +57,9 @@ I've come to the conclusion that the only way to properly route flows in a netwo
 
 # 3D display
 
-There are 3 layers in NetDim: the physical layer (Ethernet and WDM fiber trunks), the logical layer (routes), and the traffic layer (traffic links).
+There are 4 layers in NetDim: the physical layer (Ethernet and optical links), the layer 2 (optical channel, LACP LAG), the layer 3 (pseudowire, BGP peering) and the traffic layer (traffic links).
 In order to enhance network visualization, it is possible to have a per-layer view of the network.
-Nodes are drawn at all 3 layers, and connected with a dashed line to further improve the display.
+Nodes are drawn at all 4 layers, and connected with a dashed line to further improve the display.
 
 ![AS Management](https://github.com/mintoo/networks/raw/master/Readme/3D-display.PNG)
 
