@@ -33,8 +33,8 @@ The main menu in NetDim is made of five panels: Creation, Routing, Drawing, Disp
 A drawing algorithm aims at placing all nodes in a visually optimal fashion, for the user to better comprehend how the network is organized. Drawing algorithms can be applied a either all nodes displayed on the canvas, or a subset of nodes if a selection exists at the time the algorithm starts.
 
   The main idea behind graph drawing algorithm is to assign forces to nodes and links and try to minimize the energy of the resulting system:
-    * nodes are considered electrically charged particles and assigned to Coulomb force to repulse each other
-    * links are considered springs, and the two remote ends of the link are attracted, following the Hooke's law principle
+    * Nodes are considered electrically charged particles and assigned to Coulomb force to repulse each other
+    * Links are considered springs, and the two remote ends of the link are attracted, following the Hooke's law principle
 
   The parameters used by the algorithm can be modified by the user in the Drawing panel:
     * Coulomb factor: constant of the Coulomb law: it is the strength of the repulsion force.
