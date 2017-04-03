@@ -15,7 +15,7 @@ Devices can be grouped together in an Autonomous System (AS). An AS is a set of 
 
 The main menu in NetDim is made of five panels: Creation, Routing, Drawing, Display and View.
 
-- the 'Creation' panel allows the user to switch between the two main modes: the object creation mode, and the selection mode. 
+- The 'Creation' panel allows the user to switch between the two main modes: the object creation mode, and the selection mode. 
   Clicking on the blue cross activates the "Selection mode", used for selecting and moving the nodes on the canvas. Whenever an object is selected, it is highlighted in red.
   Clicking on any object in the menu activates the "Creation mode": for a node, a single left-click on the canvas creates a new object; for a link, pressing left-click allows to draw a line from the source node to the destination node of the link.
 
@@ -32,16 +32,16 @@ The main menu in NetDim is made of five panels: Creation, Routing, Drawing, Disp
   * A frame to execute a force-based drawing algorithm. 
 A drawing algorithm aims at placing all nodes in a visually optimal fashion, for the user to better comprehend how the network is organized. Drawing algorithms can be applied a either all nodes displayed on the canvas, or a subset of nodes if a selection exists at the time the algorithm starts.
 
-  The main idea behind graph drawing algorithm is to assign forces to nodes and links and try to minimize the energy of the resulting system:
+    The main idea behind graph drawing algorithm is to assign forces to nodes and links and try to minimize the energy of the resulting system:
     * Nodes are considered electrically charged particles and assigned to Coulomb force to repulse each other
     * Links are considered springs, and the two remote ends of the link are attracted, following the Hooke's law principle
 
-  The parameters used by the algorithm can be modified by the user in the Drawing panel:
+    The parameters used by the algorithm can be modified by the user in the Drawing panel:
     * Coulomb factor: constant of the Coulomb law: it is the strength of the repulsion force.
     * Spring stiffness: constant of the Hooke's law (F = kX, where k is the spring stiffness). The higher it is, the more compressed the spring are.
     * Equilibrium length: length of the spring at the equilibrium state, when the spring is neither compressed nor stretched.
 
-  When the algorithm is being executed, the display is updated in real-time for the user to see how the nodes' position evolve. Parameters can also be modified in real-time: the change will be instantly taken into consideration.
+    When the algorithm is being executed, the display is updated in real-time for the user to see how the nodes' position evolve. Parameters can also be modified in real-time: the change will be instantly taken into consideration.
 
 - The 'Display' panel contains three frames:
 
